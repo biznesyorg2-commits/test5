@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DriveCare — Serwis Samochodowy | Projekt Demonstracyjny</title>
+<meta name="description" content="DriveCare to demonstracyjny serwis samochodowy: umów wizytę online w 30 sekund, sprawdź cennik i historię pojazdu. Wszystkie dane na tej stronie są przykładowe.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://example.com/drivecare-demo">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="DriveCare — Serwis Samochodowy (Projekt Demonstracyjny)">
+<meta property="og:description" content="Nowoczesny serwis samochodowy: zgłoszenie online, jasny proces, historia pojazdu. Strona demonstracyjna — dane przykładowe.">
+<meta property="og:url" content="https://example.com/drivecare-demo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DriveCare — Serwis Samochodowy (Projekt Demonstracyjny)">
+<meta name="twitter:description" content="Nowoczesny serwis samochodowy: zgłoszenie online, jasny proces, historia pojazdu. Strona demonstracyjna — dane przykładowe.">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%232563EB%22/><path d=%22M22 58 L30 40 H70 L78 58 V70 H68 V64 H32 V70 H22 Z%22 fill=%22white%22/><circle cx=%2235%22 cy=%2270%22 r=%226%22 fill=%22white%22/><circle cx=%2265%22 cy=%2270%22 r=%226%22 fill=%22white%22/></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "DriveCare (projekt demonstracyjny — nazwa fikcyjna)",
+  "description": "Przykładowa strona demonstracyjna serwisu samochodowego. Wszystkie dane, adresy i ceny są fikcyjne i służą wyłącznie do prezentacji projektu.",
+  "url": "https://example.com/drivecare-demo",
+  "telephone": "+48-555-000-555",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ul. Demonstracyjna 10",
+    "postalCode": "00-000",
+    "addressLocality": "Miasto Demo",
+    "addressCountry": "PL"
+  },
+  "openingHours": "Mo-Fr 08:00-18:00, Sa 09:00-13:00",
+  "priceRange": "$$",
+  "disambiguatingDescription": "UWAGA: to jest projekt demonstracyjny (portfolio), a nie działająca firma."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Czy muszę umawiać wizytę?", "acceptedAnswer": {"@type": "Answer", "text": "Nie jest to konieczne, ale rezerwacja online pozwala uniknąć oczekiwania i od razu przydziela stanowisko."}},
+    {"@type": "Question", "name": "Ile trwa diagnostyka?", "acceptedAnswer": {"@type": "Answer", "text": "Podstawowa diagnostyka komputerowa trwa zwykle od 20 do 40 minut, w zależności od zgłaszanego problemu."}},
+    {"@type": "Question", "name": "Czy dostanę wycenę przed naprawą?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Zakres i koszt prac przedstawiamy przed rozpoczęciem naprawy — bez akceptacji nic się nie zaczyna."}},
+    {"@type": "Question", "name": "Czy mogę zostawić samochód rano?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, przyjmujemy auta od rana, a status naprawy możesz śledzić przez cały dzień."}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://example.com/drivecare-demo"},
+    {"@type": "ListItem", "position": 2, "name": "Usługi", "item": "https://example.com/drivecare-demo#uslugi"},
+    {"@type": "ListItem", "position": 3, "name": "Cennik", "item": "https://example.com/drivecare-demo#cennik"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="demo-ribbon" role="note" aria-label="Informacja o projekcie demonstracyjnym">
+  DEMO / PROJEKT POKAZOWY — wszystkie dane na tej stronie są przykładowe
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-name">DriveCare</span>
+      <span class="brand-sub">Auto Service / Demo</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Otwórz menu" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="primary-nav" id="primaryNav">
+      <a href="#uslugi">Usługi</a>
+      <a href="#proces">Jak działamy</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+48555000555" class="header-phone">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span>+48 555 000 555</span>
+      </a>
+      <a href="#rezerwacja" class="btn btn-primary">Umów wizytę</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroHeading">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Przyjmujemy nowe zlecenia</p>
+        <h1 id="heroHeading">Co dzieje się z Twoim autem?</h1>
+        <p class="hero-lead">Wybierz problem lub usługę, a pokażemy Ci, jak możemy pomóc.</p>
+        <div class="hero-rating">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span class="rating-value">4.9</span>
+          <span class="rating-note">Przykładowa ocena • DEMO</span>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="configurator" id="configurator">
+          <h2 class="configurator-title">Z czym przyjeżdżasz?</h2>
+          <div class="configurator-grid" id="configuratorGrid" role="listbox" aria-label="Wybierz problem z autem">
+            <button class="config-option" role="option" aria-selected="false" data-result="Diagnostyka pojazdu" data-icon="⚠">
+              <span class="config-icon" aria-hidden="true">⚠</span>
+              <span>Świeci kontrolka</span>
+            </button>
+            <button class="config-option" role="option" aria-selected="false" data-result="Kontrola układu wydechowego i zawieszenia" data-icon="◉">
+              <span class="config-icon" aria-hidden="true">◉</span>
+              <span>Auto wydaje dziwne dźwięki</span>
+            </button>
+            <button class="config-option" role="option" aria-selected="false" data-result="Kontrola układu hamulcowego" data-icon="↯">
+              <span class="config-icon" aria-hidden="true">↯</span>
+              <span>Problem z hamulcami</span>
+            </button>
+            <button class="config-option" role="option" aria-selected="false" data-result="Serwis klimatyzacji" data-icon="❄">
+              <span class="config-icon" aria-hidden="true">❄</span>
+              <span>Klimatyzacja</span>
+            </button>
+            <button class="config-option" role="option" aria-selected="false" data-result="Przegląd opon i wymiana kół" data-icon="◌">
+              <span class="config-icon" aria-hidden="true">◌</span>
+              <span>Opony / koła</span>
+            </button>
+            <button class="config-option" role="option" aria-selected="false" data-result="Przegląd okresowy pojazdu" data-icon="🔧">
+              <span class="config-icon" aria-hidden="true">🔧</span>
+              <span>Przegląd / serwis</span>
+            </button>
+            <button class="config-option config-option--wide" role="option" aria-selected="false" data-result="Rozmowa z mechanikiem o Twoim przypadku" data-icon="+">
+              <span class="config-icon" aria-hidden="true">+</span>
+              <span>Inny problem</span>
+            </button>
+          </div>
+
+          <div class="configurator-result" id="configuratorResult" hidden>
+            <p class="result-label">Dobry pierwszy krok:</p>
+            <p class="result-value" id="configuratorResultText">Diagnostyka pojazdu</p>
+            <a href="#rezerwacja" class="btn btn-primary btn-block">Przejdź dalej →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK BOOKING -->
+  <section class="booking" id="rezerwacja" aria-labelledby="bookingHeading">
+    <div class="section-inner">
+      <h2 id="bookingHeading">Umów wizytę w 30 sekund</h2>
+
+      <form class="booking-form" id="bookingForm" novalidate
+            action="https://api.web3forms.com/submit" method="POST">
+
+        <!-- === WEB3FORMS CONFIG ===
+             1. Get a free access key at https://web3forms.com (just an email address, no signup).
+             2. Paste it below instead of YOUR_WEB3FORMS_ACCESS_KEY.
+             3. That's it — no backend needed, submissions arrive by email. -->
+        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="subject" value="Nowe zgłoszenie z formularza rezerwacji — DriveCare (demo)">
+        <input type="hidden" name="from_name" value="Formularz rezerwacji DriveCare">
+        <input type="hidden" name="usluga" id="fieldUsluga" value="">
+        <input type="hidden" name="termin" id="fieldTermin" value="">
+        <!-- honeypot spam trap — must stay hidden and empty -->
+        <input type="checkbox" name="botcheck" class="hp-field" style="display:none" tabindex="-1" autocomplete="off">
+
+        <ol class="progress" aria-hidden="true">
+          <li class="progress-step is-active" data-step="1">1</li>
+          <li class="progress-line"></li>
+          <li class="progress-step" data-step="2">2</li>
+          <li class="progress-line"></li>
+          <li class="progress-step" data-step="3">3</li>
+          <li class="progress-line"></li>
+          <li class="progress-step" data-step="4">4</li>
+        </ol>
+
+        <div class="form-step is-active" data-step-panel="1">
+          <h3>Co chcesz zrobić?</h3>
+          <div class="pill-group" role="radiogroup" aria-label="Wybierz usługę" data-syncs="fieldUsluga">
+            <button type="button" class="pill" role="radio" aria-checked="false">Diagnostyka</button>
+            <button type="button" class="pill" role="radio" aria-checked="false">Opony</button>
+            <button type="button" class="pill" role="radio" aria-checked="false">Hamulce</button>
+            <button type="button" class="pill" role="radio" aria-checked="false">Olej</button>
+            <button type="button" class="pill" role="radio" aria-checked="false">Klimatyzacja</button>
+            <button type="button" class="pill" role="radio" aria-checked="false">Inne</button>
+          </div>
+        </div>
+
+        <div class="form-step" data-step-panel="2">
+          <h3>Jakim autem przyjeżdżasz?</h3>
+          <div class="field-grid">
+            <label class="field">
+              <span>Marka</span>
+              <select name="marka">
+                <option value="">Wybierz markę</option>
+                <option>Volkswagen</option>
+                <option>Toyota</option>
+                <option>Audi</option>
+                <option>BMW</option>
+                <option>Ford</option>
+                <option>Inna</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Model</span>
+              <input type="text" name="model" placeholder="np. Golf">
+            </label>
+            <label class="field">
+              <span>Rok produkcji</span>
+              <input type="text" name="rok" inputmode="numeric" placeholder="np. 2019">
+            </label>
+          </div>
+        </div>
+
+        <div class="form-step" data-step-panel="3">
+          <h3>Kiedy?</h3>
+          <div class="pill-group" role="radiogroup" aria-label="Wybierz termin" data-syncs="fieldTermin">
+            <button type="button" class="pill" role="radio" aria-checked="false">Dzisiaj</button>
+            <button type="button" class="pill" role="radio" aria-checked="false">Jutro</button>
+            <button type="button" class="pill" role="radio" aria-checked="false">Ten tydzień</button>
+            <button type="button" class="pill" role="radio" aria-checked="false">Inny termin</button>
+          </div>
+        </div>
+
+        <div class="form-step" data-step-panel="4">
+          <h3>Numer telefonu</h3>
+          <label class="field">
+            <span>Telefon</span>
+            <input type="tel" name="telefon" placeholder="np. 600 000 000" required>
+          </label>
+        </div>
+
+        <div class="form-nav">
+          <button type="button" class="btn btn-ghost" id="stepBack" hidden>Wstecz</button>
+          <button type="button" class="btn btn-primary" id="stepNext">Dalej</button>
+          <button type="submit" class="btn btn-primary" id="stepSubmit" hidden>Wyślij zgłoszenie</button>
+        </div>
+
+        <p class="form-success" id="formSuccess" role="status" hidden>
+          Dziękujemy! Zgłoszenie zostało wysłane — skontaktujemy się wkrótce.
+        </p>
+        <p class="form-error" id="formError" role="alert" hidden>
+          Coś poszło nie tak przy wysyłce. Spróbuj ponownie lub zadzwoń: <a href="tel:+48555000555">+48 555 000 555</a>.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- PROBLEM -> ROZWIAZANIE -->
+  <section class="problems" aria-labelledby="problemsHeading">
+    <div class="section-inner">
+      <h2 id="problemsHeading">Nie musisz wiedzieć, co jest zepsute.</h2>
+      <p class="section-lead">Powiedz nam, co zauważyłeś.</p>
+
+      <ul class="problem-list" id="problemList">
+        <li class="problem-item">
+          <button class="problem-trigger" aria-expanded="false">
+            <span>Auto ściąga na bok</span>
+            <span class="problem-chevron" aria-hidden="true">↓</span>
+          </button>
+          <div class="problem-panel"><p>Zwykle oznacza to problem z geometrią kół lub zużyte elementy zawieszenia. Sprawdzamy ustawienie osi i stan amortyzatorów.</p></div>
+        </li>
+        <li class="problem-item">
+          <button class="problem-trigger" aria-expanded="false">
+            <span>Piszczy przy hamowaniu</span>
+            <span class="problem-chevron" aria-hidden="true">↓</span>
+          </button>
+          <div class="problem-panel"><p>To sygnał do kontroli układu hamulcowego — najczęściej zużyte klocki lub tarcze wymagające wymiany.</p></div>
+        </li>
+        <li class="problem-item">
+          <button class="problem-trigger" aria-expanded="false">
+            <span>Świeci Check Engine</span>
+            <span class="problem-chevron" aria-hidden="true">↓</span>
+          </button>
+          <div class="problem-panel"><p>Podłączamy komputer diagnostyczny, odczytujemy kody błędów i sprawdzamy, co faktycznie wymaga naprawy.</p></div>
+        </li>
+        <li class="problem-item">
+          <button class="problem-trigger" aria-expanded="false">
+            <span>Klimatyzacja nie chłodzi</span>
+            <span class="problem-chevron" aria-hidden="true">↓</span>
+          </button>
+          <div class="problem-panel"><p>Sprawdzamy poziom czynnika, szczelność układu i sprawność sprężarki, a następnie serwisujemy klimatyzację.</p></div>
+        </li>
+        <li class="problem-item">
+          <button class="problem-trigger" aria-expanded="false">
+            <span>Auto wibruje</span>
+            <span class="problem-chevron" aria-hidden="true">↓</span>
+          </button>
+          <div class="problem-panel"><p>Najczęściej to koła wymagające wyważenia lub elementy zawieszenia — sprawdzamy oba na jednym stanowisku.</p></div>
+        </li>
+        <li class="problem-item">
+          <button class="problem-trigger" aria-expanded="false">
+            <span>Problem z odpalaniem</span>
+            <span class="problem-chevron" aria-hidden="true">↓</span>
+          </button>
+          <div class="problem-panel"><p>Sprawdzamy stan akumulatora, alternator i wykonujemy pełną diagnostykę układu rozruchowego.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WIRTUALNA KARTA SAMOCHODU -->
+  <section class="vehicle-card-section" aria-labelledby="vehicleHeading">
+    <div class="section-inner">
+      <h2 id="vehicleHeading">Jedno auto. Pełna historia serwisowa.</h2>
+
+      <div class="vehicle-card">
+        <div class="vehicle-silhouette" aria-hidden="true">
+          <svg viewBox="0 0 320 140" width="100%" height="100%">
+            <path d="M20 100 L40 60 Q60 40 100 38 L200 38 Q235 40 260 60 L300 100 L300 112 L20 112 Z" fill="none" stroke="#2563EB" stroke-width="3"/>
+            <line x1="70" y1="60" x2="230" y2="60" stroke="#2563EB" stroke-width="2"/>
+            <circle cx="75" cy="112" r="16" fill="none" stroke="#2563EB" stroke-width="3"/>
+            <circle cx="245" cy="112" r="16" fill="none" stroke="#2563EB" stroke-width="3"/>
+          </svg>
+        </div>
+
+        <div class="vehicle-details">
+          <p class="vehicle-name">Volkswagen Golf <span>2019</span></p>
+          <p class="vehicle-meta">Ostatni serwis: 12.08.2026</p>
+
+          <ul class="vehicle-status-list">
+            <li><span>Olej</span><span class="status status--ok">✓ wymieniony</span></li>
+            <li><span>Hamulce</span><span class="status status--ok">✓ sprawdzone</span></li>
+            <li><span>Opony</span><span class="status status--warn">! kontrola za 2 000 km</span></li>
+            <li><span>Klimatyzacja</span><span class="status status--ok">✓ serwis wykonany</span></li>
+          </ul>
+          <p class="vehicle-tag">Przykładowa karta pojazdu / DEMO</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USLUGI -->
+  <section class="services" id="uslugi" aria-labelledby="servicesHeading">
+    <div class="section-inner">
+      <h2 id="servicesHeading">Wszystko, czego potrzebuje Twoje auto.</h2>
+
+      <div class="services-layout">
+        <div class="services-nav" role="tablist" aria-label="Kategorie usług" id="servicesNav">
+          <button class="service-tab is-active" role="tab" aria-selected="true" data-target="diagnostyka">Diagnostyka</button>
+          <button class="service-tab" role="tab" aria-selected="false" data-target="mechanika">Mechanika</button>
+          <button class="service-tab" role="tab" aria-selected="false" data-target="hamulce">Hamulce</button>
+          <button class="service-tab" role="tab" aria-selected="false" data-target="zawieszenie">Zawieszenie</button>
+          <button class="service-tab" role="tab" aria-selected="false" data-target="opony">Opony</button>
+          <button class="service-tab" role="tab" aria-selected="false" data-target="klimatyzacja">Klimatyzacja</button>
+          <button class="service-tab" role="tab" aria-selected="false" data-target="okresowy">Serwis okresowy</button>
+        </div>
+
+        <div class="services-content" id="servicesContent">
+          <div class="service-panel is-active" id="diagnostyka" role="tabpanel">
+            <h3>Diagnostyka</h3>
+            <p>Znajdujemy źródło problemu, zanim zaczniemy naprawę — bez zgadywania.</p>
+            <ul><li>Diagnostyka komputerowa</li><li>Kasowanie błędów</li><li>Kontrola parametrów</li><li>Diagnostyka silnika</li><li>Kontrola elektroniki</li></ul>
+          </div>
+          <div class="service-panel" id="mechanika" role="tabpanel" hidden>
+            <h3>Mechanika</h3>
+            <p>Naprawy mechaniczne wykonywane po akceptacji zakresu prac przez klienta.</p>
+            <ul><li>Naprawy silnika</li><li>Wymiana rozrządu</li><li>Układ chłodzenia</li><li>Sprzęgło</li><li>Przeglądy podzespołów</li></ul>
+          </div>
+          <div class="service-panel" id="hamulce" role="tabpanel" hidden>
+            <h3>Hamulce</h3>
+            <p>Bezpieczeństwo zaczyna się od sprawnego układu hamulcowego.</p>
+            <ul><li>Wymiana klocków</li><li>Wymiana tarcz</li><li>Płyn hamulcowy</li><li>Zaciski i przewody</li></ul>
+          </div>
+          <div class="service-panel" id="zawieszenie" role="tabpanel" hidden>
+            <h3>Zawieszenie</h3>
+            <p>Komfort i stabilność jazdy zależą od stanu zawieszenia.</p>
+            <ul><li>Amortyzatory</li><li>Geometria kół</li><li>Tuleje i wahacze</li><li>Sprężyny</li></ul>
+          </div>
+          <div class="service-panel" id="opony" role="tabpanel" hidden>
+            <h3>Opony</h3>
+            <p>Sezonowa wymiana i bieżąca kontrola stanu ogumienia.</p>
+            <ul><li>Wymiana opon</li><li>Wyważanie kół</li><li>Naprawa przebić</li><li>Przechowanie sezonowe</li></ul>
+          </div>
+          <div class="service-panel" id="klimatyzacja" role="tabpanel" hidden>
+            <h3>Klimatyzacja</h3>
+            <p>Pełna obsługa układu klimatyzacji przed sezonem i w razie usterek.</p>
+            <ul><li>Uzupełnienie czynnika</li><li>Kontrola szczelności</li><li>Dezynfekcja układu</li><li>Wymiana filtra kabinowego</li></ul>
+          </div>
+          <div class="service-panel" id="okresowy" role="tabpanel" hidden>
+            <h3>Serwis okresowy</h3>
+            <p>Regularne przeglądy zgodne z zaleceniami producenta.</p>
+            <ul><li>Wymiana oleju i filtrów</li><li>Przegląd okresowy</li><li>Kontrola płynów</li><li>Przygotowanie do sezonu</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK -->
+  <section class="pricing" id="cennik" aria-labelledby="pricingHeading">
+    <div class="section-inner">
+      <h2 id="pricingHeading">Przykładowy cennik</h2>
+      <p class="section-lead">Ceny przykładowe demonstracyjne*</p>
+
+      <ul class="price-list">
+        <li><span>Diagnostyka komputerowa</span><span class="price">od 120 zł*</span></li>
+        <li><span>Wymiana oleju</span><span class="price">od 100 zł*</span></li>
+        <li><span>Serwis klimatyzacji</span><span class="price">od 180 zł*</span></li>
+        <li><span>Wymiana kół</span><span class="price">od 120 zł*</span></li>
+        <li><span>Kontrola zawieszenia</span><span class="price">od 100 zł*</span></li>
+      </ul>
+      <p class="price-note">* Ceny przykładowe na potrzeby projektu demonstracyjnego.</p>
+      <a href="#cennik" class="link-arrow">Zobacz pełny cennik →</a>
+    </div>
+  </section>
+
+  <!-- DZISIAJ W WARSZTACIE -->
+  <section class="workshop-status" aria-labelledby="statusHeading">
+    <div class="section-inner">
+      <h2 id="statusHeading">Dzisiaj w serwisie</h2>
+
+      <div class="status-board">
+        <div class="status-card">
+          <p class="status-bay">Stanowisko 01</p>
+          <p class="status-car">BMW 3</p>
+          <p class="status-job">Hamulce</p>
+          <p class="status-badge status-badge--progress">● W trakcie</p>
+        </div>
+        <div class="status-card">
+          <p class="status-bay">Stanowisko 02</p>
+          <p class="status-car">Toyota Corolla</p>
+          <p class="status-job">Serwis olejowy</p>
+          <p class="status-badge status-badge--done">● Gotowe</p>
+        </div>
+        <div class="status-card">
+          <p class="status-bay">Stanowisko 03</p>
+          <p class="status-car">Audi A4</p>
+          <p class="status-job">Diagnostyka</p>
+          <p class="status-badge status-badge--diag">● Diagnoza</p>
+        </div>
+        <div class="status-card status-card--empty">
+          <p class="status-bay">Stanowisko 04</p>
+          <p class="status-car">—</p>
+          <p class="status-job">&nbsp;</p>
+          <p class="status-badge status-badge--free">● Wolne</p>
+        </div>
+      </div>
+      <p class="section-note">Przykładowe dane demonstracyjne</p>
+    </div>
+  </section>
+
+  <!-- JAK WYGLADA WIZYTA -->
+  <section class="journey" id="proces" aria-labelledby="journeyHeading">
+    <div class="section-inner">
+      <h2 id="journeyHeading">Jak wygląda wizyta</h2>
+
+      <div class="journey-track" id="journeyTrack">
+        <div class="journey-fill" id="journeyFill"></div>
+        <div class="journey-step" data-desc="Zgłaszasz się online lub telefonicznie i wybierasz dogodny termin.">
+          <span class="journey-dot"></span><span class="journey-label">Rezerwacja</span>
+        </div>
+        <div class="journey-step" data-desc="Przyjmujemy auto na stanowisko i potwierdzamy zgłoszony problem.">
+          <span class="journey-dot"></span><span class="journey-label">Przyjęcie auta</span>
+        </div>
+        <div class="journey-step" data-desc="Wykonujemy diagnostykę, aby dokładnie określić zakres prac.">
+          <span class="journey-dot"></span><span class="journey-label">Diagnoza</span>
+        </div>
+        <div class="journey-step" data-desc="Przedstawiamy wycenę i czekamy na Twoją akceptację.">
+          <span class="journey-dot"></span><span class="journey-label">Akceptacja</span>
+        </div>
+        <div class="journey-step" data-desc="Naprawa rozpoczyna się dopiero po Twojej zgodzie.">
+          <span class="journey-dot"></span><span class="journey-label">Naprawa</span>
+        </div>
+        <div class="journey-step" data-desc="Odbierasz auto wraz z opisem wykonanych prac.">
+          <span class="journey-dot"></span><span class="journey-label">Odbiór</span>
+        </div>
+      </div>
+      <p class="journey-desc" id="journeyDesc">Zgłaszasz się online lub telefonicznie i wybierasz dogodny termin.</p>
+    </div>
+  </section>
+
+  <!-- TRANSPARENTNOSC -->
+  <section class="transparency" aria-labelledby="transparencyHeading">
+    <div class="section-inner">
+      <h2 id="transparencyHeading">Najpierw informacja. Potem naprawa.</h2>
+
+      <ol class="transparency-list">
+        <li><span class="t-num">01</span><div><h3>Diagnoza</h3><p>Najpierw sprawdzamy problem.</p></div></li>
+        <li><span class="t-num">02</span><div><h3>Kontakt</h3><p>Informujemy o zakresie prac.</p></div></li>
+        <li><span class="t-num">03</span><div><h3>Akceptacja</h3><p>Klient podejmuje decyzję.</p></div></li>
+        <li><span class="t-num">04</span><div><h3>Naprawa</h3><p>Dopiero wtedy zaczynamy.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PORONWANIE -->
+  <section class="compare" aria-labelledby="compareHeading">
+    <div class="section-inner">
+      <h2 id="compareHeading">Po staremu vs. po naszemu</h2>
+      <div class="compare-grid">
+        <div class="compare-col compare-col--old">
+          <h3>Po staremu</h3>
+          <ul>
+            <li>Dzwonisz kilka razy</li>
+            <li>Nie wiesz, kiedy będzie termin</li>
+            <li>Nie znasz zakresu prac</li>
+            <li>Brak informacji</li>
+          </ul>
+        </div>
+        <div class="compare-col compare-col--new">
+          <h3>DriveCare</h3>
+          <ul>
+            <li>Zgłoszenie online</li>
+            <li>Jasny proces</li>
+            <li>Kontakt przed naprawą</li>
+            <li>Historia serwisowa</li>
+          </ul>
+        </div>
+      </div>
+      <p class="section-note">Prezentacja sposobu komunikacji na stronie — nie stanowi porównania z konkretną, istniejącą firmą.</p>
+    </div>
+  </section>
+
+  <!-- OPINIE -->
+  <section class="reviews" id="opinie" aria-labelledby="reviewsHeading">
+    <div class="section-inner">
+      <h2 id="reviewsHeading">Opinie klientów</h2>
+    </div>
+    <div class="reviews-ticker" aria-hidden="true">
+      <div class="reviews-track">
+        <div class="review-card"><p class="stars">★★★★★</p><p>„Szybko i konkretnie.”</p><p class="review-author">— Marek / opinia demo</p></div>
+        <div class="review-card"><p class="stars">★★★★★</p><p>„Dobry kontakt.”</p><p class="review-author">— Anna / opinia demo</p></div>
+        <div class="review-card"><p class="stars">★★★★★</p><p>„Wszystko wyjaśnione przed naprawą.”</p><p class="review-author">— Kamil / opinia demo</p></div>
+        <div class="review-card"><p class="stars">★★★★★</p><p>„Szybko i konkretnie.”</p><p class="review-author">— Marek / opinia demo</p></div>
+        <div class="review-card"><p class="stars">★★★★★</p><p>„Dobry kontakt.”</p><p class="review-author">— Anna / opinia demo</p></div>
+        <div class="review-card"><p class="stars">★★★★★</p><p>„Wszystko wyjaśnione przed naprawą.”</p><p class="review-author">— Kamil / opinia demo</p></div>
+      </div>
+    </div>
+    <p class="section-note center">Wszystkie opinie są przykładowe.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" aria-labelledby="faqHeading">
+    <div class="section-inner faq-grid">
+      <div class="faq-side">
+        <h2 id="faqHeading">Pytania? Mamy odpowiedzi.</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">Czy muszę umawiać wizytę?<span aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>Nie jest to konieczne, ale rezerwacja online pozwala uniknąć oczekiwania.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">Ile trwa diagnostyka?<span aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>Zwykle od 20 do 40 minut, w zależności od zgłaszanego problemu.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">Czy dostanę wycenę przed naprawą?<span aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>Tak — zakres i koszt prac przedstawiamy przed rozpoczęciem naprawy.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">Czy mogę zostawić samochód rano?<span aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>Tak, przyjmujemy auta od samego rana.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">Czy można przyjechać z własnymi częściami?<span aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>Tak, po wcześniejszym ustaleniu szczegółów z serwisem.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">Czy serwisujecie wszystkie marki?<span aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>Tak, obsługujemy pojazdy większości popularnych marek.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">Jak wygląda płatność?<span aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>Gotówką, kartą lub przelewem — do ustalenia przy odbiorze auta.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">Czy można umówić wizytę online?<span aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>Tak, formularz rezerwacji znajduje się na górze strony.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section class="contact" id="kontakt" aria-labelledby="contactHeading">
+    <div class="section-inner">
+      <h2 id="contactHeading">Twój następny serwis zaczyna się tutaj.</h2>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span class="t-num">01</span>
+          <h3>Zadzwoń</h3>
+          <a href="tel:+48555000555">+48 555 000 555</a>
+        </div>
+        <div class="contact-card">
+          <span class="t-num">02</span>
+          <h3>Umów online</h3>
+          <p>Wypełnij formularz w 30 sekund</p>
+          <a href="#rezerwacja" class="link-arrow">Przejdź do formularza →</a>
+        </div>
+        <div class="contact-card">
+          <span class="t-num">03</span>
+          <h3>Dojedź</h3>
+          <address>ul. Demonstracyjna 10<br>00-000 Miasto Demo</address>
+        </div>
+      </div>
+
+      <div class="map-placeholder" role="img" aria-label="Mapa demonstracyjna, lokalizacja przykładowa">
+        Mapa / Demo Location
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <p class="brand-name">DriveCare</p>
+      <p class="brand-sub">Auto Service — Projekt demonstracyjny</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="#uslugi">Usługi</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#kontakt">Kontakt</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+  <p class="footer-legal">© 2026 DriveCare · DEMO PROJECT — wszystkie dane są fikcyjne.</p>
+</footer>
+
+<div class="floating-action-bar" role="navigation" aria-label="Szybkie akcje">
+  <a href="tel:+48555000555" class="fab-btn fab-btn--ghost">Zadzwoń</a>
+  <a href="#rezerwacja" class="fab-btn fab-btn--primary">Umów wizytę</a>
+</div>
+
+<a href="#rezerwacja" class="floating-desktop-btn">Umów wizytę</a>
+
+<!-- CHATBOT (scenariusze, bez AI) -->
+<button type="button" class="cb-launcher" id="cbLauncher" aria-label="Otwórz czat z asystentem" aria-controls="cbPanel" aria-expanded="false">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+  <span class="cb-launcher-dot" aria-hidden="true"></span>
+</button>
+
+<section class="cb-panel" id="cbPanel" role="dialog" aria-label="Asystent DriveCare">
+  <header class="cb-header">
+    <span class="cb-avatar" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#2563EB"/><path d="M22 58 L30 40 H70 L78 58 V70 H68 V64 H32 V70 H22 Z" fill="#fff"/><circle cx="35" cy="70" r="6" fill="#fff"/><circle cx="65" cy="70" r="6" fill="#fff"/></svg>
+    </span>
+    <div class="cb-head-text">
+      <p class="cb-title">Asystent DriveCare</p>
+      <p class="cb-status"><span class="cb-status-dot" aria-hidden="true"></span>Odpowiada od razu (wersja demo)</p>
+    </div>
+    <button type="button" class="cb-close" id="cbClose" aria-label="Zamknij czat">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+  <div class="cb-log" id="cbLog" role="log" aria-live="polite"></div>
+  <footer class="cb-foot">
+    <span>Bot ze scenariuszami, bez AI</span>
+    <button type="button" class="cb-restart" id="cbRestart">Zacznij od nowa</button>
+  </footer>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
